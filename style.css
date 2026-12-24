@@ -1,0 +1,31 @@
+/* Style the entire page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Style the heading */
+h1 {
+    color: #333333;
+    font-size: 36px;
+}
+
+/* Style the task list */
+#tasks {
+    list-style-type: none;
+    padding: 0;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+/* Style each task */
+#tasks li {
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
